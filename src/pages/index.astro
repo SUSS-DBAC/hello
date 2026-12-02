@@ -1,15 +1,63 @@
 ---
+// Hello page for SUSS DBAC — SUSS DBA Alumni Association.
 ---
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Hello from SUSS DBAC — SUSS DBA Alumni Association. Website coming soon." />
     <title>Hello — SUSS DBAC</title>
+    <style>
+      :root { color-scheme: light dark; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+        background: #f4f6f8;
+        color: #1a2332;
+        padding: 24px;
+      }
+      main {
+        max-width: 560px;
+        width: 100%;
+        background: #fff;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 48px 40px;
+        text-align: center;
+        box-shadow: 0 8px 30px rgba(26, 35, 50, 0.08);
+      }
+      .eyebrow {
+        margin: 0 0 12px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #0b5fa5;
+      }
+      h1 { margin: 0 0 8px; font-size: 40px; line-height: 1.2; }
+      h2 { margin: 0 0 16px; font-size: 20px; font-weight: 600; color: #475569; }
+      p { margin: 8px 0; line-height: 1.7; color: #475569; }
+      a { color: #0b5fa5; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .contact { margin-top: 24px; padding-top: 20px; border-top: 1px solid #e2e8f0; font-size: 14px; }
+    </style>
   </head>
   <body>
-    <h1>Hello, world!</h1>
-    <p>Hello from SUSS DBAC — sussdba.org test page.</p>
-    <p>Contact: sussdba@gmail.com</p>
+    <main>
+      <p class="eyebrow">SUSS DBAC</p>
+      <h1>Hello, world!</h1>
+      <h2>你好，世界！</h2>
+      <p>Hello from SUSS DBAC — the SUSS DBA Alumni Association.</p>
+      <p>这里是 SUSS DBA 校友会（DBAC），网站建设中，敬请期待。</p>
+      <p class="contact">
+        Website: <a href="https://sussdba.org">sussdba.org</a><br />
+        Contact: <a href="mailto:sussdba@gmail.com">sussdba@gmail.com</a>
+      </p>
+    </main>
   </body>
 </html>
